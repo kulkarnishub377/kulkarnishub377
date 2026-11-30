@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 244" width="1000" height="244" role="img" aria-label="Key impact numbers"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#00b4d8"/><stop offset="1" stop-color="#00ff9c"/></linearGradient></defs>
+<g transform="translate(0 0)" opacity="0">
+  <animate attributeName="opacity" from="0" to="1" begin="0.0s" dur=".6s" fill="freeze"/>
+  <rect width="184" height="112" rx="10" fill="#0b1630" stroke="#1b3358"/>
+  <rect width="4" height="112" rx="2" fill="#00ff9c"/>
+  <text x="20" y="48" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="32" font-weight="800" fill="#00ff9c">50K+</text>
+  <text x="20" y="72" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="14" font-weight="700" fill="#e6f1ff">vehicles read a day</text>
+  <text x="20" y="92" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="11" fill="#6f8db3">~100 km highway corridor</text>
+</g>
+<g transform="translate(204 0)" opacity="0">
+  <animate attributeName="opacity" from="0" to="1" begin="0.12s" dur=".6s" fill="freeze"/>
+  <rect width="184" height="112" rx="10" fill="#0b1630" stroke="#1b3358"/>
+  <rect width="4" height="112" rx="2" fill="#00b4d8"/>
+  <text x="20" y="48" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="32" font-weight="800" fill="#00b4d8">12 : 1</text>
+  <text x="20" y="72" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="14" font-weight="700" fill="#e6f1ff">cameras per GPU</text>
+  <text x="20" y="92" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="11" fill="#6f8db3">every detector on, RTX 5060 Ti</text>
+</g>
+<g transform="translate(408 0)" opacity="0">
+  <animate attributeName="opacity" from="0" to="1" begin="0.24s" dur=".6s" fill="freeze"/>
+  <rect width="184" height="112" rx="10" fill="#0b1630" stroke="#1b3358"/>
+  <rect width="4" height="112" rx="2" fill="#00b4d8"/>
+  <text x="20" y="48" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="32" font-weight="800" fill="#00b4d8">126 ms</text>
+  <text x="20" y="72" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="14" font-weight="700" fill="#e6f1ff">detect + track</text>
+  <text x="20" y="92" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="11" fill="#6f8db3">median per frame, Jetson Orin Nano</text>
+</g>
+<g transform="translate(612 0)" opacity="0">
+  <animate attributeName="opacity" from="0" to="1" begin="0.36s" dur=".6s" fill="freeze"/>
+  <rect width="184" height="112" rx="10" fill="#0b1630" stroke="#1b3358"/>
+  <rect width="4" height="112" rx="2" fill="#00ff9c"/>
+  <text x="20" y="48" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="32" font-weight="800" fill="#00ff9c">&lt;150 ms</text>
+  <text x="20" y="72" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="14" font-weight="700" fill="#e6f1ff">operator alert</text>
+  <text x="20" y="92" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="11" fill="#6f8db3">SSE / Socket.IO dashboard</text>
+</g>
+<g transform="translate(816 0)" opacity="0">
+  <animate attributeName="opacity" from="0" to="1" begin="0.48s" dur=".6s" fill="freeze"/>
+  <rect width="184" height="112" rx="10" fill="#0b1630" stroke="#1b3358"/>
+  <rect width="4" height="112" rx="2" fill="#ffd166"/>
+  <text x="20" y="48" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="32" font-weight="800" fill="#ffd166">90%+</text>
+  <text x="20" y="72" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="14" font-weight="700" fill="#e6f1ff">ANPR accuracy</text>
+  <text x="20" y="92" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="11" fill="#6f8db3">in production, PP-OCRv4</text>
+</g>
+<g transform="translate(0 132)" opacity="0">
+  <animate attributeName="opacity" from="0" to="1" begin="0.6s" dur=".6s" fill="freeze"/>
+  <rect width="184" height="112" rx="10" fill="#0b1630" stroke="#1b3358"/>
+  <rect width="4" height="112" rx="2" fill="#00b4d8"/>
+  <text x="20" y="48" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="32" font-weight="800" fill="#00b4d8">150K+</text>
+  <text x="20" y="72" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="14" font-weight="700" fill="#e6f1ff">re-ID queries a day</text>
+  <text x="20" y="92" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="11" fill="#6f8db3">under 100 ms each, FAISS IVF</text>
+</g>
+<g transform="translate(204 132)" opacity="0">
+  <animate attributeName="opacity" from="0" to="1" begin="0.72s" dur=".6s" fill="freeze"/>
+  <rect width="184" height="112" rx="10" fill="#0b1630" stroke="#1b3358"/>
+  <rect width="4" height="112" rx="2" fill="#00ff9c"/>
+  <text x="20" y="48" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="32" font-weight="800" fill="#00ff9c">30x</text>
+  <text x="20" y="72" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="14" font-weight="700" fill="#e6f1ff">faster retrieval</text>
+  <text x="20" y="92" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="11" fill="#6f8db3">brute force to FAISS IVF</text>
+</g>
+<g transform="translate(408 132)" opacity="0">
+  <animate attributeName="opacity" from="0" to="1" begin="0.84s" dur=".6s" fill="freeze"/>
+  <rect width="184" height="112" rx="10" fill="#0b1630" stroke="#1b3358"/>
+  <rect width="4" height="112" rx="2" fill="#00b4d8"/>
+  <text x="20" y="48" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="32" font-weight="800" fill="#00b4d8">26</text>
+  <text x="20" y="72" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="14" font-weight="700" fill="#e6f1ff">streams on one GPU</text>
+  <text x="20" y="92" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="11" fill="#6f8db3">TMCS incident detection</text>
+</g>
+<g transform="translate(612 132)" opacity="0">
+  <animate attributeName="opacity" from="0" to="1" begin="0.96s" dur=".6s" fill="freeze"/>
+  <rect width="184" height="112" rx="10" fill="#0b1630" stroke="#1b3358"/>
+  <rect width="4" height="112" rx="2" fill="#ffd166"/>
+  <text x="20" y="48" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="32" font-weight="800" fill="#ffd166">2,400+</text>
+  <text x="20" y="72" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="14" font-weight="700" fill="#e6f1ff">automated tests</text>
+  <text x="20" y="92" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="11" fill="#6f8db3">VIDS 2,100+ and TMCS 360</text>
+</g>
+<g transform="translate(816 132)" opacity="0">
+  <animate attributeName="opacity" from="0" to="1" begin="1.08s" dur=".6s" fill="freeze"/>
+  <rect width="184" height="112" rx="10" fill="#0b1630" stroke="#1b3358"/>
+  <rect width="4" height="112" rx="2" fill="#00ff9c"/>
+  <text x="20" y="48" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="32" font-weight="800" fill="#00ff9c">141K</text>
+  <text x="20" y="72" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="14" font-weight="700" fill="#e6f1ff">Google clicks</text>
+  <text x="20" y="92" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="11" fill="#6f8db3">MHADA Explorer, 3 months</text>
+</g></svg>

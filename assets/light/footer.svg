@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 150" width="1000" height="150" role="img" aria-label="Footer"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#0077b6"/><stop offset="1" stop-color="#1a7f37"/></linearGradient></defs>
+<rect width="1000" height="150" rx="14" fill="#ffffff"/>
+<rect x=".5" y=".5" width="999" height="149" rx="14" fill="none" stroke="#d0d7de"/>
+<rect x="0" y="146" width="120" height="3" rx="1.5" fill="url(#g)">
+  <animate attributeName="x" values="0;880;0" dur="6s" repeatCount="indefinite"/></rect>
+<text x="500" y="58" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="28" font-weight="800" fill="#1f2328">Real-time vision. Real hardware. Real roads.</text>
+<text x="500" y="90" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="15" fill="#57606a">Building AI systems from models to production.</text>
+<text x="500" y="124" text-anchor="middle" font-family="'Consolas','Courier New',monospace" font-size="13" letter-spacing="3" fill="#1a7f37">&gt; STATUS: OPEN TO COMPUTER VISION AND EDGE AI ROLES_</text></svg>
